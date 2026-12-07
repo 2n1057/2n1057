@@ -1,3 +1,3 @@
 <a href="https://antropy.so">
-  <img width="1731" height="909" alt="anceeee" src="https://github.com/user-attachments/assets/d479c6fa-f36f-434f-9cfe-81ceb900f03a" />
+  <img width="1731" height="909" alt="iojewio" src="https://github.com/user-attachments/assets/529afe91-292b-4675-9c48-5cafb414e203" />
 </a>

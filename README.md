@@ -1,3 +1,3 @@
 <a href="https://antropy.so">
-  <img width="1731" height="909" alt="ancesorialplanefundo" src="https://github.com/user-attachments/assets/b8a29217-eae1-439f-a406-5279f26429c1" />
+  <img width="1731" height="909" alt="anceeee" src="https://github.com/user-attachments/assets/afae7dda-122f-489d-8139-093499a9a128" />
 </a>
